@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="uk" data-theme="dark">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KromsnK — Портфоліо розробника</title>
+    <script>
+    (function () {
+      const saved = localStorage.getItem('portfolio-theme');
+      const prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
+      const theme = saved || (prefersLight ? 'light' : 'dark');
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+    </script>
+    <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="site-header" id="top">
+        <div class="container header-inner">
+            <a href="#hero" class="logo" aria-label="На головну">
+                <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                    <rect x="2" y="2" width="28" height="28" rx="7" stroke="currentColor" stroke-width="2.2" />
+                    <path d="M11 10L21 16L11 22V10Z" fill="var(--accent-cyan)" />
+                    <circle cx="22" cy="10" r="2.5" fill="var(--accent-gold)" />
+                </svg>
+                <span>KromsnK<span class="logo-dot">.dev</span></span>
+            </a>
+
+            <nav class="main-nav" aria-label="Головна навігація">
+                <ul class="nav-list" id="navList">
+                    <li><a href="#hero" class="nav-link">Головна</a></li>
+                    <li><a href="#about" class="nav-link">Про мене</a></li>
+                    <li><a href="#projects" class="nav-link">Мої проєкти</a></li>
+                    <li><a href="#contacts" class="nav-link">Контакти</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button type="button" class="theme-toggle" id="themeToggle" aria-label="Перемкнути тему">
+                    <span class="theme-icon" id="themeIcon" aria-hidden="true">☀</span>
+                    <span class="theme-label" id="themeLabel">Світла</span>
+                </button>
+
+                <button type="button"
+                        class="burger-btn"
+                        id="burgerBtn"
+                        aria-label="Відкрити меню"
+                        aria-expanded="false"
+                        aria-controls="navList">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero" id="hero">
+            <div class="container hero-grid">
+                <div class="hero-content reveal">
+                    <span class="hero-badge">C# / .NET 10 • WPF • Web Development</span>
+                    <h1>Ласкаво просимо на сайт <span class="text-accent">KromsnK!</span></h1>
+                    <p class="hero-subtitle">Я створюю креативні вебрішення та десктоп-інструменти з чистою архітектурою.</p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">Дізнатися більше</a>
+                        <a href="#contacts" class="btn btn-ghost">Зв'язатися</a>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal" aria-hidden="true">
+                    <svg class="hero-svg" viewBox="0 0 420 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="20" y="24" width="380" height="292" rx="18" fill="var(--bg-surface)" stroke="var(--border)" stroke-width="2" />
+                        <circle cx="52" cy="52" r="6" fill="var(--accent-crimson)" />
+                        <circle cx="74" cy="52" r="6" fill="var(--accent-gold)" />
+                        <circle cx="96" cy="52" r="6" fill="var(--accent-green)" />
+                        <line x1="20" y1="78" x2="400" y2="78" stroke="var(--border)" stroke-width="1.5" />
+
+                        <!-- Simulated code / architecture nodes -->
+                        <rect class="svg-pulse-1" x="48" y="106" width="140" height="16" rx="8" fill="var(--accent-cyan)" opacity="0.85" />
+                        <rect x="48" y="138" width="210" height="10" rx="5" fill="var(--text-muted)" opacity="0.35" />
+                        <rect x="48" y="160" width="175" height="10" rx="5" fill="var(--text-muted)" opacity="0.25" />
+
+                        <rect class="svg-float" x="242" y="104" width="130" height="92" rx="12" fill="var(--bg-elevated)" stroke="var(--accent-cyan)" stroke-width="1.5" />
+                        <circle cx="272" cy="134" r="10" fill="var(--accent-gold)" opacity="0.9" />
+                        <circle cx="342" cy="134" r="10" fill="var(--accent-crimson)" opacity="0.85" />
+                        <circle cx="307" cy="172" r="10" fill="var(--accent-green)" opacity="0.9" />
+                        <path d="M272 134L342 134L307 172Z" stroke="var(--accent-cyan)" stroke-width="1.5" opacity="0.7" />
+
+                        <rect x="48" y="216" width="324" height="72" rx="12" fill="var(--bg-elevated)" stroke="var(--border)" stroke-width="1.5" />
+                        <rect class="svg-bar-1" x="72" y="250" width="24" height="22" rx="4" fill="var(--accent-cyan)" />
+                        <rect class="svg-bar-2" x="112" y="236" width="24" height="36" rx="4" fill="var(--accent-green)" />
+                        <rect class="svg-bar-3" x="152" y="242" width="24" height="30" rx="4" fill="var(--accent-gold)" />
+                        <rect class="svg-bar-4" x="192" y="230" width="24" height="42" rx="4" fill="var(--accent-crimson)" />
+                        <text x="236" y="257" fill="var(--text-secondary)" font-family="monospace" font-size="14">v1.5.0 • .NET 10</text>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="section" id="about">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Про мене</h2>
+                    <p>Невеликий огляд навичок, технологій та підходу до розробки.</p>
+                </div>
+
+                <div class="about-grid reveal">
+                    <div class="about-avatar-wrap">
+                        <img src="./img/avatar.svg" alt="Аватар розробника KromsnK" class="about-avatar" />
+                    </div>
+
+                    <div class="about-text">
+                        <p>
+                            Я студент-розробник, який зосереджується на створенні практичних інструментів: від десктоп-застосунків на <strong>C# / .NET 10 (WPF, MVVM)</strong> та інтеграції з REST/WebSocket API до модульних вебсторінок на чистому <strong>HTML, CSS і JavaScript</strong>.
+                        </p>
+                        <p>
+                            У своїх проєктах приділяю увагу чистій архітектурі (розділення бізнес-логіки й інтерфейсу, SOLID, кешування, безпечне зберігання ключів) та розумінню базових алгоритмів і структур даних — від двозв'язних списків до пошуку найкоротшого шляху на графах.
+                        </p>
+
+                        <ul class="skills-list" aria-label="Ключові технології">
+                            <li>C# / .NET 10</li>
+                            <li>WPF &amp; MVVM</li>
+                            <li>HTML5 / CSS3</li>
+                            <li>JavaScript (ES6+)</li>
+                            <li>REST &amp; WebSockets</li>
+                            <li>Git / GitHub</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section class="section section-alt" id="projects">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Мої проєкти</h2>
+                    <p>Особистий flagship-проєкт і ключові реалізації з університетської практики. Натисніть на картку, щоб відкрити детальний опис.</p>
+                </div>
+
+                <div class="filter-bar reveal" id="filterBar" role="group" aria-label="Фільтр проєктів">
+                    <button type="button" class="filter-btn active" data-filter="all">Усі</button>
+                    <button type="button" class="filter-btn" data-filter="desktop">Desktop / WPF</button>
+                    <button type="button" class="filter-btn" data-filter="oop">OOP / C#</button>
+                    <button type="button" class="filter-btn" data-filter="algorithms">Алгоритми</button>
+                </div>
+
+                <div class="projects-grid" id="projectsGrid"></div>
+            </div>
+        </section>
+
+        <!-- CONTACTS SECTION -->
+        <section class="section" id="contacts">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Контакти</h2>
+                    <p>Залиште повідомлення через форму — дані валідуються та зберігаються локально у вашому браузері (<code>localStorage</code>).</p>
+                </div>
+
+                <div class="contacts-grid reveal">
+                    <div class="contact-info card">
+                        <h3>Зв'язатися зі мною</h3>
+                        <p class="contact-lead">Відкритий до фідбеку, навчальної співпраці та ідей щодо покращення проєктів.</p>
+
+                        <ul class="contact-links">
+                            <li>
+                                <span class="contact-label">Email</span>
+                                <a href="mailto:roman.kapitan.cc@gmail.com">roman.kapitan.cc@gmail.com</a>
+                            </li>
+                            <li>
+                                <span class="contact-label">GitHub</span>
+                                <a href="https://github.com/KromsnK" target="_blank" rel="noopener noreferrer">github.com/KromsnK</a>
+                            </li>
+                            <li>
+                                <span class="contact-label">LinkedIn</span>
+                                <a href="https://www.linkedin.com/in/капітан-роман-472841392" target="_blank" rel="noopener noreferrer">linkedin.com/in/Капітан-Роман</a>
+                            </li>
+                        </ul>
+
+                        <div class="saved-box">
+                            <div class="saved-box-head">
+                                <span>Збережені повідомлення (<strong id="savedCount">0</strong>)</span>
+                                <button type="button" class="btn-link" id="clearSavedBtn">Очистити</button>
+                            </div>
+                            <div id="savedMessages" class="saved-messages">
+                                <p class="muted-note">Поки що немає збережених відправлень.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form class="contact-form card" id="contactForm" novalidate>
+                        <div class="form-group">
+                            <label for="nameInput">Ім'я</label>
+                            <input type="text" id="nameInput" name="name" placeholder="Наприклад, Олена" autocomplete="name" required />
+                            <small class="field-error" id="nameError"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="emailInput">Email</label>
+                            <input type="email" id="emailInput" name="email" placeholder="name@example.com" autocomplete="email" required />
+                            <small class="field-error" id="emailError"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="messageInput">Повідомлення</label>
+                            <textarea id="messageInput" name="message" rows="5" placeholder="Опишіть запит або відгук (мінімум 10 символів)..." required></textarea>
+                            <small class="field-error" id="messageError"></small>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full">Надіслати</button>
+                        <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© 2026 Вебстудія KromsnK</p>
+
+            <div class="footer-links">
+                <a href="https://github.com/KromsnK" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="#top" class="btn-top" id="backToTop">Догори ↑</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- PROJECT MODAL -->
+    <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+        <div class="modal-dialog">
+            <button type="button" class="modal-close" id="modalClose" aria-label="Закрити вікно">×</button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script type="module" src="./js/main.js"></script>
+</body>
+</html>
