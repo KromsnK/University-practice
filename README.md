@@ -15,7 +15,6 @@ Practice/
 
 ## Live Links (Task 5–6)
 
-* **Live Portfolio (GitHub Pages):** `https://KromsnK.github.io/University-practice/portfolio/`
 * **Portfolio Source Repository:** `[https://github.com/KromsnK/University-practice](https://github.com/KromsnK/University-practice)`
 * **Contact Email:** `roman.kapitan.cc@gmail.com`
 
