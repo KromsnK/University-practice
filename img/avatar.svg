@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#f43f5e" />
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="32" fill="url(#bgGrad)" />
+  <rect x="8" y="8" width="224" height="224" rx="26" fill="none" stroke="url(#ringGrad)" stroke-width="3" />
+  <path d="M120 56L164 82V134L120 160L76 134V82L120 56Z" fill="#162033" stroke="#38bdf8" stroke-width="2.5" />
+  <text x="120" y="122" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="700">K</text>
+  <text x="120" y="198" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="15">KromsnK.dev</text>
+</svg>
